@@ -1,2 +1,4 @@
 Welcome to the DataStructuresAnd-Algorithms wiki!
-Bubble Sort will sort the elements in an ascending order. It has the time complexity O(n^2).
+Bubble Sort --> time complexity O(n^2)
+Linear Search --> time complexity O(n)
+Binary Search --> time complexity O(log n)
